@@ -10,7 +10,7 @@ Welcome to my GitHub profile! I specialize in **AI-powered development** and **v
 ## 🧠 About Me  
 
 - **Location:** Santiago, Chile  
-- **Website:** [nlarchive.com](https://nlarchive.com)  
+- **Website:** [nlarchive.cl](https://nlarchive.cl)  
 - **Languages:** Spanish (Native), English (Professional)  
 
 I’m passionate about building **AI systems**, crafting **interactive storytelling applications**, and advancing **veterinary medicine** with innovative tools.  
@@ -59,5 +59,5 @@ I’m passionate about building **AI systems**, crafting **interactive storytell
 
 ## 📬 Let’s Connect  
 
-- 🌐 Website: [nlarchive.com](https://nlarchive.com)  
+- 🌐 Website: [nlarchive.cl](https://nlarchive.cl)  
 - 🗣️ Linkedin: [Contact Me](https://www.linkedin.com/in/nicolas-larenas/)  
